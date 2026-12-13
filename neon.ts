@@ -7,7 +7,7 @@ export default defineConfig({
       name: "factory",
       source: "src/index.ts",
       env: {
-        GITHUB_REPO: "andrelandgraf/neon-todo",
+        GITHUB_REPO: "neon-solutions/neon-todo",
         GITHUB_TOKEN: process.env.GITHUB_TOKEN!,
         SENTRY_ORG: "andre-landgraf",
         SENTRY_PROJECT: "neon-todo",
