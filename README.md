@@ -6,7 +6,7 @@
 
 # neon-todo-factory
 
-[neon-factory](https://github.com/andrelandgraf/neon-factory) deployed against [neon-todo](https://github.com/andrelandgraf/neon-todo), a realtime todo app on Vercel at <https://neon-todo-six.vercel.app>.
+[neon-factory](https://github.com/andrelandgraf/neon-factory) deployed against [neon-todo](https://github.com/neon-solutions/neon-todo), a realtime todo app on Vercel at <https://neon-todo-six.vercel.app>.
 
 | Signal | What happens |
 | --- | --- |
